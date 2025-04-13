@@ -75,6 +75,40 @@ If the product is successfully created, the API will return a `ProductResponseDT
 - **400 Bad Request**: If any validation fails (e.g., if required fields are missing or incorrect).
 - **409 Conflict**: If the product code already exists (DuplicateException).
 
+### `GET /products/category/{categoryId}`
+This endpoint retrieves all products under a specific category.
+
+#### Path Parameter:
+- `categoryId` (`Long`): The ID of the category to fetch products for.
+
+#### Response:
+Returns a list of `ProductResponseDTO` objects matching the specified category.
+
+##### Example Response:
+```json
+{
+  "success": true,
+  "data": [
+    {
+      "name": "Product A",
+      "code": "PA123",
+      "description": "First product in category",
+      "price": 99.99,
+      "categoryId": 1
+    },
+    {
+      "name": "Product B",
+      "code": "PB456",
+      "description": "Second product in category",
+      "price": 149.50,
+      "categoryId": 1
+    }
+  ]
+}
+
+#### Status Codes:
+- **200 OK**: Returns the list of products in JSON format.
+- **404 Not Found**: Returns a JSON response with "Products not found for categoryId: {categoryId}"
 ---
 
 ## Service Layer - `ProductService`
