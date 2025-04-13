@@ -105,6 +105,7 @@ Returns a list of `ProductResponseDTO` objects matching the specified category.
     }
   ]
 }
+```
 
 #### Status Codes:
 - **200 OK**: Returns the list of products in JSON format.
