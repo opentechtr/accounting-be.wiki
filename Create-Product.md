@@ -125,6 +125,7 @@ This endpoint updates an existing product. The request body must include the upd
   "price": 150.0,
   "categoryId": 2
 }
+}
 
 ##### Example Response:
 {
